@@ -573,3 +573,4 @@ db.reservations.insert([
         "status": "pending",
         "notes": "Quiet table for discussion"
     }
+])
